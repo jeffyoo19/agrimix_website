@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agrimix | Smart fertiliser blending for farmers</title>
+  <meta name="description" content="Agrimix is a portable fertiliser blending machine with a web dashboard that prepares the blend your crop and soil need. Request a demo.">
+  <link rel="canonical" href="https://www.example.com/">
+  <meta property="og:title" content="Agrimix">
+  <meta property="og:description" content="Fertiliser blended for your crop, not for everyone.">
+  <meta property="og:image" content="https://www.example.com/images/machine-field.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="images/logo-mark.png">
+  <link rel="stylesheet" href="css/styles.css?v=2">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="logo" href="index.html" aria-label="Agrimix home"><img src="images/logo-mark.png" width="44" height="46" alt=""><span>AGRIMIX</span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#machine-3d">The machine</a>
+      <a href="#how">How it works</a>
+      <a href="#founders">About us</a>
+      <a class="nav-cta" href="#contact">Request a demo</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO: the machine, rotating on load -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1>Fertiliser blended for your crop, not for everyone</h1>
+          <p>Most farmers apply the same ready-made fertiliser, such as NPK 17:17:17, whatever the soil or crop. Agrimix is a low-cost, portable blending machine with a web dashboard that prepares the mix your field needs.</p>
+          <ul class="chips" aria-label="Nutrients the machine blends">
+            <li class="n">Nitrogen</li><li class="p">Phosphorus</li><li class="k">Potassium</li><li class="m">Micronutrients</li>
+          </ul>
+          <div class="actions">
+            <a class="btn" href="#contact">Request a demo</a>
+            <a class="link-light" href="#features">See what it does</a>
+          </div>
+        </div>
+
+        <div class="stage" id="machine-3d">
+          <div class="halo" aria-hidden="true"></div>
+          <div class="media">
+            <canvas id="view" role="img" aria-label="Simulation of the Agrimix machine blending fertiliser"></canvas>
+            <video id="sim" src="videos/videossimulation.mp4" autoplay muted loop playsinline preload="auto"></video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="hills" aria-hidden="true">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0 120V70C200 10 420 0 640 40S1080 110 1260 60C1340 40 1400 30 1440 40V120Z"/></svg>
+    </div>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="wrap section">
+      <h2>How Agrimix works</h2>
+      <ol class="steps">
+        <li><h3>Tell us about your field</h3><p>Enter your crop, acreage and location in the web dashboard.</p></li>
+        <li><h3>Get a blend made for your soil</h3><p>The dashboard recommends a blend using agronomic data.</p></li>
+        <li><h3>We blend it on the spot</h3><p>The machine doses nitrogen, phosphorus, potassium and micronutrients from separate bins.</p></li>
+        <li><h3>Apply and keep records</h3><p>Print the recommendation and track quantities and costs.</p></li>
+      </ol>
+    </section>
+
+    <!-- IN THE FIELD -->
+    <section id="value" class="wrap section value">
+      <div class="value-intro">
+        <div>
+          <h2>The value we promise</h2>
+          <p>Most smallholder cooperatives buy the same pre-blended fertiliser whatever their soil needs. Much of it is wasted, and yields stay low. Agrimix blends on site, to your soil data, so every kilo works harder.</p>
+        </div>
+        <p class="today"><strong>Today:</strong> about <b>35%</b> of fertiliser is wasted, and yields are about <b>2.2 t/ha</b>, against a potential of <b>4&ndash;5 t/ha</b>.</p>
+      </div>
+
+      <h3 class="with">With Agrimix (projected)</h3>
+      <dl class="figures">
+        <div class="fig fig-lead">
+          <dt>Fertiliser wasted</dt>
+          <dd><span class="from">35%</span><span class="arrow" aria-hidden="true">&rarr;</span><span class="sr"> to </span><span class="to">10%</span></dd>
+          <div class="bars" aria-hidden="true">
+            <div class="bar"><small>Today</small><span style="--w:35%"></span></div>
+            <div class="bar"><small>With Agrimix</small><span style="--w:10%"></span></div>
+          </div>
+        </div>
+        <div class="fig fig-yield"><dt>Crop yield, from about 2.2 to 2.6 t/ha</dt><dd>+20%</dd></div>
+        <div class="fig fig-benefit"><dt>Estimated yearly benefit per cooperative (USD 900 saved, USD 1,080 earned)</dt><dd>USD 1,980</dd></div>
+        <div class="fig fig-payback"><dt>Estimated payback on the USD 2,600 machine, shared by the cooperative</dt><dd>16 months</dd></div>
+      </dl>
+      <p class="note">These are projections. Results from our field trials will be published here.</p>
+      <a class="btn" href="#contact">Request a demo</a>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="band">
+      <div class="wrap section">
+        <h2>What the machine does</h2>
+        <div class="features">
+          <article class="f-big">
+            <h3>Separate nutrient bins</h3>
+            <p>Nitrogen, phosphorus, potassium and micronutrients are stored apart and combined only in the amounts you need.</p>
+          </article>
+          <article>
+            <h3>Automatic dosing</h3>
+            <p>Sensors and controllers measure each nutrient so the blend matches the recommendation.</p>
+          </article>
+          <article>
+            <h3>Portable and small-scale</h3>
+            <p>Designed for cooperatives and agro-dealers as well as individual farms.</p>
+          </article>
+          <article class="f-wide">
+            <h3>Web dashboard</h3>
+            <p>Shows the recommended blend, records ratios, quantities and costs, and prints advice for the farmer.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CO-FOUNDERS -->
+    <section id="founders" class="wrap section">
+      <h2>Meet the co-founders</h2>
+      <div class="founders">
+        <figure>
+          <img src="Images/img_tresor.jpeg" alt="Mabano Tresor" width="600" height="750" loading="lazy">
+          <figcaption><strong>Mabano Tresor</strong>Agronomy</figcaption>
+        </figure>
+        <figure>
+          <img src="Images/img_jeff.jpeg" alt="Jeffrey Kwame Andoh" width="600" height="750" loading="lazy">
+          <figcaption><strong>Jeffrey Kwame Andoh</strong>Automation engineering</figcaption>
+        </figure>
+        <figure>
+          <img src="Images/img_aladine (1).jpeg" alt="Alae-eddine Moumen" width="600" height="750" loading="lazy">
+          <figcaption><strong>Alae-eddine Moumen</strong>Business and IT</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- FIELD TRIALS -->
+    <section class="band">
+      <div class="wrap section">
+        <h2>Field trials</h2>
+        <p>[We are testing / We will test] Agrimix blends against generic fertiliser in controlled trials at [UM6P experimental fields]. We will publish the results here.</p>
+        <p><a href="#contact">Join the pilot</a></p>
+
+        <!-- ADD AFTER REAL TRIALS: copy one block per farmer, with written permission
+        <figure class="quote">
+          <blockquote>[Farmer's own words]</blockquote>
+          <figcaption>[Name], [location]. Crop: [crop], [area] ha, season [year]</figcaption>
+        </figure>
+
+        <table>
+          <tr><th>Crop</th><th>Area (ha)</th><th>Agrimix yield (t/ha)</th><th>Generic fertiliser yield (t/ha)</th><th>Fertiliser cost difference</th></tr>
+          <tr><td>[crop]</td><td>[ ]</td><td>[ ]</td><td>[ ]</td><td>[ ]</td></tr>
+        </table>
+        -->
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <div class="wrap section contact-grid">
+        <div>
+          <h2>Request a demo</h2>
+          <p>Tell us about your farm and we will show you the machine and the dashboard working on a real blend.</p>
+        </div>
+        <form id="contact-form" action="https://formspree.io/f/YOUR_ID" method="POST">
+          <label for="name">Name</label>
+          <input id="name" name="name" autocomplete="name" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <label for="message">Tell us about your farm</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
+          <label class="check"><input type="checkbox" name="consent" required>
+            I agree that Agrimix may use these details to reply to me.</label>
+          <p><a href="privacy.html">How we handle your data</a></p>
+          <button class="btn" type="submit">Request a demo</button>
+          <p id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="foot-logo" href="index.html" aria-label="Agrimix home"><img src="Images/logo-mark.png" width="38" height="40" alt=""><span>AGRIMIX</span></a>
+      <p>&copy; 2026 Agrimix</p>
+      <a href="https://www.linkedin.com/company/YOUR_PAGE">LinkedIn</a>
+      <a href="https://www.facebook.com/YOUR_PAGE">Facebook</a>
+      <a href="https://wa.me/YOUR_NUMBER">WhatsApp</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="legal.html">Legal notice</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/machine.js" defer></script>
+</body>
+</html>
